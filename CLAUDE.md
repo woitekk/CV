@@ -32,3 +32,10 @@ Static personal CV site: `index.html` is the entry point, loading `src/main.js` 
 **Testing:** Playwright E2E only (`tests/e2e/`). No unit test framework. Config in `playwright.config.js` — runs Chromium, Firefox, and WebKit sequentially; 2 retries in CI.
 
 **Content convention:** Keep CV data in a single source (`content/cv.json` or `content/cv.md`) rather than embedding it in HTML, so content can be updated without touching layout.
+
+## Git workflow
+
+Never commit directly to `master`. For every change:
+1. Create a branch: `git checkout -b feat/<short-desc>`
+2. Commit and push the branch
+3. Open a PR with `gh pr create` — the user merges it themselves
