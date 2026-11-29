@@ -38,4 +38,4 @@ Static personal CV site: `index.html` is the entry point, loading `src/main.js` 
 Never commit directly to `master`. For every change:
 1. Create a branch: `git checkout -b feat/<short-desc>`
 2. Commit and push the branch
-3. Open a PR with `gh pr create` — the user merges it themselves
+3. Stop — the user opens and merges the PR themselves
