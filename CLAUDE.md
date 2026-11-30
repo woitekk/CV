@@ -8,8 +8,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 npm run dev          # Start Vite dev server at http://localhost:5173
 npm run build        # Production build → dist/
 npm run preview      # Serve built dist/ on port 5173
-npm run lint         # ESLint on JS/TS files
+npm run lint         # ESLint (flat config: eslint.config.mjs)
 npm run fmt          # Prettier format all files
+npm run fmt:check    # Prettier check without writing
 npm run test:e2e     # Run all Playwright E2E tests (headless, 3 browsers)
 npm run test:e2e:headed  # Same with browser UI visible
 ```
@@ -44,7 +45,7 @@ Never commit directly to `master`. For every change:
    Use short kebab-case: `fix/footer-copyright`.
 3. Commit in small, focused commits. Message: imperative mood, ≤72 chars
    (`Add contact section`, `Fix nav overflow on mobile`). One logical change per branch.
-4. Before pushing, run `npm run build` and `npm run test:e2e` (dev server running).
+4. Before pushing, run `npm run lint`, `npm run build` and `npm run test:e2e` (dev server running).
    Don't push if they fail; report the failure instead.
 5. Never stage `screenshot.png`, `test-results/`, `.claude/settings.local.json`
    or other local artifacts. Stage files explicitly, not `git add -A`.
