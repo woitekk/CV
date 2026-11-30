@@ -16,6 +16,7 @@ npm run test:e2e:headed  # Same with browser UI visible
 ```
 
 Run a single E2E test:
+
 ```bash
 npx playwright test tests/e2e/home.spec.js -g "test name"
 ```
