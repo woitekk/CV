@@ -19,6 +19,8 @@ jobs:
         run: npm ci
       - name: Lint
         run: npm run lint
+      - name: Check formatting
+        run: npm run fmt:check
       - name: Install Playwright browsers
         run: npx playwright install --with-deps
       - name: Build site
