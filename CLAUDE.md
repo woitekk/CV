@@ -24,7 +24,8 @@ Never commit directly to `master`. For every change:
    Use short kebab-case: `fix/footer-copyright`.
 3. Commit in small, focused commits. Message: imperative mood, ≤72 chars
    (`Add contact section`, `Fix nav overflow on mobile`). One logical change per branch.
-4. Before pushing, run `npm run lint`, `npm run build` and `npm run test:e2e` (dev server running).
+4. Before pushing, run `npm run lint`, `npm run fmt:check`, `npm run build` and
+   `npm run test:e2e` (dev server running) — the same checks CI runs.
    Don't push if they fail; report the failure instead.
 5. Never stage `screenshot.png`, `test-results/`, `.claude/settings.local.json`
    or other local artifacts. Stage files explicitly, not `git add -A`.
