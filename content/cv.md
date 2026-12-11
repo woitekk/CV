@@ -1,5 +1,3 @@
-# Wojciech Komorowski
-
 **QA Engineer · AI Testing · Test Automation · Financial Analyst**
 
 QA engineer working since 2019 across banking, healthcare and e-commerce. Most recently I test an internal AI chatbot for a large corporation, checking its answers against source documents and its connections to MCP servers. I write Gherkin scenarios, automate them in Playwright with C#, and use vibe-coding to build test tooling faster. Alongside IT, I bring over 15 years of experience in financial analysis and investment oversight for EU-funded projects.
@@ -60,6 +58,6 @@ Over 15 years in EU-funded infrastructure projects covering energy, roads, cultu
 - New technologies
 
 ## Contact
-- **Email:** komorowski.wojciech@gmail.com
+- **Email:** [komorowski.wojciech@gmail.com](mailto:komorowski.wojciech@gmail.com)
 - **Phone:** 661 263 594
 - **Location:** Łódź, Poland
