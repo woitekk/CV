@@ -5,6 +5,7 @@ QA engineer working since 2019 across banking, healthcare and e-commerce. Most r
 ## Skills
 
 ### AI and chatbot testing (latest work)
+
 - Testing an internal AI chatbot in a corporate environment
 - Verifying answer correctness against the cited sources
 - Embeddings and source retrieval behind the answers
@@ -13,6 +14,7 @@ QA engineer working since 2019 across banking, healthcare and e-commerce. Most r
 - Vibe-coding to build test tooling quickly
 
 ### Testing
+
 - Test cases and scenarios from requirements
 - Manual UI, API, integration and system tests
 - Microservices and event-driven systems (Apache Kafka)
@@ -21,6 +23,7 @@ QA engineer working since 2019 across banking, healthcare and e-commerce. Most r
 - SQL data analysis (PostgreSQL, Oracle)
 
 ### Automation
+
 - Gherkin scenarios (BDD) automated in Playwright with C#
 - Azure DevOps and Jenkins
 - UFT One, VBScript and HP ALM for legacy projects
@@ -28,6 +31,7 @@ QA engineer working since 2019 across banking, healthcare and e-commerce. Most r
 - Reporting results to business stakeholders
 
 ### Tools and methods
+
 - Postman, Swagger, Chrome DevTools
 - Jira (Xray), Confluence, qTest
 - Git, Visual Studio, Rider
@@ -35,6 +39,7 @@ QA engineer working since 2019 across banking, healthcare and e-commerce. Most r
 - Basic Selenium and Java
 
 ### Web
+
 - Responsive WordPress sites
 - PHP, JavaScript, HTML, CSS
 - Site security and maintenance
@@ -53,11 +58,13 @@ Over 15 years in EU-funded infrastructure projects covering energy, roads, cultu
 - **ca. PLN 320 m** in grant funding supported
 
 ## Interests
+
 - Ambient and drone music
 - Track cycling (fixed gear) and road cycling
 - New technologies
 
 ## Contact
+
 - **Email:** [komorowski.wojciech@gmail.com](mailto:komorowski.wojciech@gmail.com)
 - **Phone:** 661 263 594
 - **Location:** Łódź, Poland
