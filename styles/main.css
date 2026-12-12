@@ -122,8 +122,9 @@ a {
   text-decoration: none;
   border-bottom: 1px solid var(--fg-muted);
 }
-.row-body a:hover {
-  border-bottom-color: var(--fg);
+.row-body a:hover,
+.row-body a:focus-visible {
+  border-bottom-color: transparent;
 }
 
 footer {
@@ -132,6 +133,83 @@ footer {
   color: var(--fg-muted);
   font-size: 13px;
   border-top: 1px solid var(--rule);
+}
+
+/* ---------- Crayon effects (see design/crayon-hover-demo.html) ---------- */
+:root {
+  --crayon-red: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'><path d='M2 12 Q 25 4 50 11 T 100 10 T 150 12 T 198 8' fill='none' stroke='%23e8553d' stroke-width='5' stroke-linecap='round'/><path d='M4 15 Q 40 9 80 14 T 160 13 T 196 12' fill='none' stroke='%23e8553d' stroke-width='3' stroke-linecap='round' opacity='.7'/></svg>");
+  --crayon-blue: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'><path d='M2 12 Q 25 4 50 11 T 100 10 T 150 12 T 198 8' fill='none' stroke='%233d8fe8' stroke-width='5' stroke-linecap='round'/><path d='M4 15 Q 40 9 80 14 T 160 13 T 196 12' fill='none' stroke='%233d8fe8' stroke-width='3' stroke-linecap='round' opacity='.7'/></svg>");
+  --crayon-green: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'><path d='M2 12 Q 25 4 50 11 T 100 10 T 150 12 T 198 8' fill='none' stroke='%234caf6a' stroke-width='5' stroke-linecap='round'/><path d='M4 15 Q 40 9 80 14 T 160 13 T 196 12' fill='none' stroke='%234caf6a' stroke-width='3' stroke-linecap='round' opacity='.7'/></svg>");
+  --crayon-purple: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'><path d='M2 12 Q 25 4 50 11 T 100 10 T 150 12 T 198 8' fill='none' stroke='%239b59d0' stroke-width='5' stroke-linecap='round'/><path d='M4 15 Q 40 9 80 14 T 160 13 T 196 12' fill='none' stroke='%239b59d0' stroke-width='3' stroke-linecap='round' opacity='.7'/></svg>");
+  --crayon-highlight: #ffd23f;
+}
+
+/* Links: a crayon underline is drawn in on hover / keyboard focus */
+nav a,
+.row-body a {
+  position: relative;
+  display: inline-block;
+}
+nav a::after,
+.row-body a::after {
+  content: '';
+  position: absolute;
+  left: -4%;
+  bottom: -0.15em;
+  height: 0.5em;
+  width: 0;
+  background: var(--crayon-red) no-repeat left center / 100% 100%;
+  filter: url(#crayon);
+  pointer-events: none;
+}
+nav a:nth-child(4n + 2)::after {
+  background-image: var(--crayon-blue);
+}
+nav a:nth-child(4n + 3)::after {
+  background-image: var(--crayon-green);
+}
+nav a:nth-child(4n + 4)::after {
+  background-image: var(--crayon-purple);
+}
+nav a:hover::after,
+nav a:focus-visible::after,
+.row-body a:hover::after,
+.row-body a:focus-visible::after {
+  width: 108%;
+  transition: width 0.35s ease-out;
+}
+
+/* Section labels: a crayon highlighter sweeps in behind the heading when
+   its section is hovered or reached through the nav */
+.row h2 {
+  position: relative;
+  isolation: isolate;
+  justify-self: end;
+  align-self: start;
+  padding: 0 6px;
+}
+.row h2::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--crayon-highlight);
+  border-radius: 6px 12px 8px 14px;
+  clip-path: inset(0 100% 0 0);
+  filter: url(#crayon);
+  z-index: -1;
+}
+.row:hover h2::before,
+.row h2:target::before {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0.4s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav a::after,
+  .row-body a::after,
+  .row h2::before {
+    transition: none !important;
+  }
 }
 
 @media (max-width: 640px) {
@@ -150,6 +228,7 @@ footer {
     margin-bottom: 48px;
   }
   .row h2 {
+    justify-self: start;
     text-align: left;
     margin-bottom: 8px;
   }
